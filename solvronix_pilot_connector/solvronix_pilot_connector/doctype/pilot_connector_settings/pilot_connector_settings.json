@@ -6,7 +6,7 @@
  "field_order": ["enabled", "position", "column_break_1", "pilot_url", "section_access", "allowed_roles"],
  "fields": [
   {"default": "1", "description": "Show the Solvronix Pilot button in the desk.", "fieldname": "enabled", "fieldtype": "Check", "label": "Show Pilot Button"},
-  {"default": "Right", "fieldname": "position", "fieldtype": "Select", "label": "Button Position", "options": "Right\nLeft"},
+  {"default": "Right", "description": "Starting position. Each user can drag the button to another place.", "fieldname": "position", "fieldtype": "Select", "label": "Button Position", "options": "Right\nLeft"},
   {"fieldname": "column_break_1", "fieldtype": "Column Break"},
   {"default": "https://pilot.solvronix.com", "description": "Change only if Solvronix gives you a different address.", "fieldname": "pilot_url", "fieldtype": "Data", "label": "Pilot Address", "options": "URL", "reqd": 1},
   {"fieldname": "section_access", "fieldtype": "Section Break", "label": "Who sees the button"},
@@ -14,7 +14,7 @@
  ],
  "issingle": 1,
  "links": [],
- "modified": "2026-10-23 16:00:00.000000",
+ "modified": "2026-12-29 16:00:00.000000",
  "modified_by": "Administrator",
  "module": "Solvronix Pilot Connector",
  "name": "Pilot Connector Settings",

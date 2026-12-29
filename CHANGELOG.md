@@ -2,6 +2,16 @@
 
 All notable changes to the Solvronix Pilot Connector. Versions follow [Semantic Versioning](https://semver.org/). Frappe Cloud and the install steps use the `version-16` branch, which always points at the latest tested release.
 
+## [0.1.8] — 2026-12-29 — Put the button where you want it
+
+### Added
+- **Move the Pilot button.** Drag it to any height on the left or right side of the screen, with a mouse or by touch. It settles at the nearest edge, stays clear of the page header, and is in the same place next time you open ERPNext in that browser.
+- **Move it without dragging.** Right-click the button (or press the menu key on the keyboard) to move it to the other side, up or down, or back to its starting position.
+
+### Changed
+- The chat panel opens next to the button, wherever you put it.
+- **Button Position** in Pilot Connector Settings is now the starting position. People who have moved their button keep their own place.
+
 ## [0.1.7] — 2026-11-12 — Button settings apply without a reload
 
 ### Changed

@@ -16,6 +16,11 @@
 		s.setAttribute("data-pilot-url", cfg.pilot_url);
 		s.setAttribute("data-site", cfg.site);
 		s.setAttribute("data-position", cfg.position);
+		s.setAttribute("data-movable", "1");
+		s.setAttribute(
+			"data-menu-labels",
+			JSON.stringify([__("Move to other side"), __("Move up"), __("Move down"), __("Reset position")])
+		);
 		if (frappe.boot.lang) s.setAttribute("data-lang", frappe.boot.lang);
 		document.body.appendChild(s);
 	}
