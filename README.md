@@ -50,7 +50,7 @@ In ERPNext, open **Pilot Connector Settings** (System Manager only):
 | Setting | What it does |
 |---|---|
 | Enabled | Show or hide the Pilot button for everyone. |
-| Position | Button at the bottom right or bottom left. |
+| Position | Where the button starts: bottom right or bottom left. Each user can drag it to another place. |
 | Pilot Address | Leave as `https://pilot.solvronix.com`. |
 | Allowed Roles | Only users with one of these roles see the button. Empty means every desk user. |
 
@@ -76,8 +76,9 @@ bench restart
 
 | Version | Date | Highlights |
 |---|---|---|
-| **0.1.7** | 2026-11-12 | Button settings apply without a reload |
-| **0.1.6** | 2026-11-11 | Ready for the Frappe Cloud Marketplace (Frappe 16) |
+| **0.1.8** | 2026-12-29 | Put the button where you want it |
+| 0.1.7 | 2026-11-12 | Button settings apply without a reload |
+| 0.1.6 | 2026-11-11 | Ready for the Frappe Cloud Marketplace (Frappe 16) |
 | 0.1.5 | 2026-11-11 | Phone alerts without setup; `your-erpnext-address/pilot` short address |
 | 0.1.4 | 2026-11-11 | Button code ships inside the app; fresh installs work straight away |
 | 0.1.2 | 2026-11-06 | Install steps and first tests |
